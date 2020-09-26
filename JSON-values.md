@@ -1,23 +1,21 @@
 ```json
 {
     "menu": {
-        "state": 2,
-        "^List of states could be found here": "https://vk.cc/aA7CrM",
+        "state": 2,  //List of states could be found here": "https://vk.cc/aA7CrM
         "skinFolder": "MoeYandere 2018-05-13",
-        "gameMode": 0,
-        "^STD, Taiko, Catch, Mania":"(Ascending order)",
-        "isChatEnabled": 0, // Is F8/F9 triggered?
+        "gameMode": 0, //STD, Taiko, Catch, Mania":"(Ascending order)
+        "isChatEnabled": 0, //Is F8/F9 triggered?
         "bm": {
             "time": {
                 "firstObj": 6963,
                 "current": 21984,
-                "full": 260563, // Please never use this unless absolutely necessary. Deprecated token. (indicates time of the last hit object) Use mp3 instead. 
+                "full": 260563, //Please never use this unless absolutely necessary. Deprecated token. (indicates time of the last hit object) Use mp3 instead. 
                 "mp3": 269836
             },
             "id": 1083202,
             "set": 509341,
             "md5": "15e4903f055561cad44f48d8ae929550",
-            "rankedStatus": 4, // unknown, unsubmitted, pending/wip/graveyard, unused, ranked, approved, qualified (Ascending order)
+            "rankedStatus": 4, //unknown, unsubmitted, pending/wip/graveyard, unused, ranked, approved, qualified (Ascending order)
             "metadata": {
                 "artist": "REOL",
                 "title": "YoiYoi Kokon",
@@ -59,7 +57,7 @@
             "97": 305,
             "96": 292,
             "95": 284,
-            "strains": [ // Difficulty strain of the map, could be used to display strain graph
+            "strains": [ //Difficulty strain of the map, could be used to display strain graph
                 0,
                 0,
                 0,
@@ -108,7 +106,7 @@
             "0": 0,
             "sliderBreaks": 0,
             "unstableRate": 131.88863093302524,
-            "hitErrorArray": [ // Unstable rate array
+            "hitErrorArray": [ //Unstable rate array
                 2,
                 35,
                 -2,
@@ -170,7 +168,7 @@
         "pp": {
             "current": 51,
             "fc": 385,
-            "maxThisPlay": 385 // Possible pp this play, counts misses
+            "maxThisPlay": 385 //Possible pp this play, counts misses
         },
         "leaderboard": {
             "hasLeaderboard": true,
@@ -184,14 +182,14 @@
                 "h100": 11,
                 "h50": 0,
                 "h0": 0,
-                "team": 0, // 0 - solo, 1 OR 2 is BLUE/RED
+                "team": 0, //0 - solo, 1 OR 2 is BLUE/RED
                 "position": 51,
                 "isPassing": 1
             },
-            "slots": [{ // gameplay leaderboard slots. Score order
+            "slots": [{ //gameplay leaderboard slots. Score order
                     "name": "Exarch",
                     "score": 54862276,
-                    "combo": 0, // only visible in multiplayer or ourplayer in solo
+                    "combo": 0, //only visible in multiplayer or ourplayer in solo
                     "maxCombo": 1811,
                     "mods": "HDHR",
                     "h300": 1115,
