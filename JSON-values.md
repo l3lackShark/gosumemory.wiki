@@ -3,7 +3,7 @@
     "menu": {
         "state": 2, 
         "skinFolder": "MoeYandere 2018-05-13",
-        "gameMode": 0, //STD, Taiko, Catch, Mania" (Ascending order)
+        "gameMode": 0, //STD, Taiko, Catch, Mania (Ascending order)
         "isChatEnabled": 0, //Is F8/F9 triggered?
         "bm": {
             "time": {
