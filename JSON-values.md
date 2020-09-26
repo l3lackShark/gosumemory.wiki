@@ -1,9 +1,11 @@
 ```json
 {
     "menu": {
-        "state": 2, // List of states could be found [here](https://github.com/Piotrekol/ProcessMemoryDataFind/blob/99e2014447f6d5e5ba3943076bc8210b6498db5c/OsuMemoryDataProvider/OsuMemoryStatus.cs#L3)
+        "state": 2,
+        "^List of states could be found here": "https://vk.cc/aA7CrM",
         "skinFolder": "MoeYandere 2018-05-13",
-        "gameMode": 0, //STD, Taiko, Catch, Mania (Ascending order) 
+        "gameMode": 0,
+        "^STD, Taiko, Catch, Mania":"(Ascending order),
         "isChatEnabled": 0, // Is F8/F9 triggered?
         "bm": {
             "time": {
