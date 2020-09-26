@@ -1,9 +1,9 @@
 ```json
 {
     "menu": {
-        "state": 2,  //List of states could be found here": https://vk.cc/aA7CrM
+        "state": 2,  //List of states could be found here: https://vk.cc/aA7CrM
         "skinFolder": "MoeYandere 2018-05-13",
-        "gameMode": 0, //STD, Taiko, Catch, Mania":"(Ascending order)
+        "gameMode": 0, //STD, Taiko, Catch, Mania" (Ascending order)
         "isChatEnabled": 0, //Is F8/F9 triggered?
         "bm": {
             "time": {
