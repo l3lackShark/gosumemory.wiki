@@ -105,6 +105,10 @@
             "50": 0,
             "0": 0,
             "sliderBreaks": 0,
+            "grade": {
+                  "current": "B",
+                  "maxThisPlay": "A"
+            },
             "unstableRate": 131.88863093302524,
             "hitErrorArray": [ //Unstable rate array
                 2,
