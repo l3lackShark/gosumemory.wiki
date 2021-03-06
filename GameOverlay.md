@@ -14,7 +14,7 @@ To interact with the overlay hold RIGHT SHIFT (**LEFT WON'T WORK**) and hit one 
 * PgUP/PgDown to change the scale
 * Delete to reset the overlay into it's original position and scale
 
-Or you could change the offsets manually in the `config.ini` (0,0 being the bottom left corner)
+Or you could change the offsets manually in the `config.ini` (0,0 being the bottom left corner and scale is a float value multiplied by 10, represented as integer)
 
 To enable OBS capture of the overlay make sure to check the `Capture third-party overlays (such as stream)` box in the Game Capture properties.
 
