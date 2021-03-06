@@ -21,6 +21,6 @@ Or you could change the offsets manually in the `config.ini` (0,0 being the bott
 
 To enable OBS capture of the overlay make sure to check the `Capture third-party overlays (such as stream)` box in the Game Capture properties.
 
-Please note that this could very well be used to develop cheats/other types of software that will give you advantage against other players. We **DO NOT** provide such overlays and **ARE AGAINST** that. You will be banned if you use this in a cheating manner. However, you should be safe if you use one of the overlays that we provide.
+Please note that this could very well be used to develop cheats/other types of software that will give you advantage against other players. We **DO NOT** provide such overlays and **ARE AGAINST** that. You will be banned if you use this in a cheating manner. However, you should be safe if you use one of the overlays that we provide as it works exactly the same way as Steam/Discord overlay.
 
 If you have any questions, contact us in Discord: https://discord.gg/8enr4qD
