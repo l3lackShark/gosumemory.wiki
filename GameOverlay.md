@@ -15,7 +15,7 @@ To interact with the overlay hold RIGHT SHIFT (**LEFT WON'T WORK**) and hit one 
 * Delete to reset the overlay into it's original position and scale
 
 Or you could change the offsets manually in the `config.ini` (0,0 being the bottom left corner and scale is a float value multiplied by 10, represented as integer)
-* If you get white screen and a 404 error make sure that `overlayURL` is correct and you have the letest version of the static folder. You can obtain it at https://github.com/l3lackShark/static/releases/latest (unzip the contents of `static-x.x.x to `static` in your gosumemory folder)
+* If you get white screen and a 404 error make sure that `overlayURL` is correct and you have the letest version of the static folder. You can obtain it at https://github.com/l3lackShark/static/releases/latest (unzip the contents of `static-x.x.x` to `static` in your gosumemory folder)
 * config.ini is not fetched at runtime, so you have to restart gosumemory every time you make a change in there
 
 
