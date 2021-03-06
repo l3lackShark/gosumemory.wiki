@@ -15,3 +15,5 @@ To move the position of the overlay Hold RIGHT SHIFT (**LEFT WON'T WORK**) and h
 Or you could change the offsets manually in the `config.ini` (0,0 being the bottom left corner)
 
 To enable OBS capture of the overlay make sure to check the `Capture third-party overlays (such as stream)` box in the Game Capture properties.
+
+Please note that this could very well be used to develop cheats/other types of software that will give you advantage against other players. We **DO NOT** provide such overlays and **ARE AGAINST** that. You will be banned if you use this in a cheating manner. However, you should be safe if you use one of the overlays that we provide.
