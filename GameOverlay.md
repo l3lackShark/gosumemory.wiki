@@ -5,7 +5,7 @@ Set `gameWidth` and `gameHeight` according to your in-game resolution. \
 
 `overlayURL` could be any overlay that we have (look up http://localhost:24050) Get `overlayWidth` and `overlayHeight` from `Included Counters` spoiler on our [main page](https://github.com/l3lackShark/gosumemory) \
 
-**It is VERY important to set correct `overlayWidth` and `overlayHeight`**. 1920x1080 will work on almost everyting but you will sacrifice a lot of performance, because empty pixels are still pixels (1920x1080x4)=**8 MILLION bytes we have to push every 17ms**
+**It is VERY important to set correct `overlayWidth` and `overlayHeight`**. 1920x1080 will work on almost everyting but you will sacrifice a lot of performance, because empty pixels are still pixels (1920x1080x4)=**8 MILLION bytes that we have to push every 17ms**
 
 Once you load up your game you should be able to see your overlay at the bottom left corner.
 
