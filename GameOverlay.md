@@ -1,9 +1,11 @@
 To enable in-game overlays, go to your `config.ini` (should be right next to `gosumemory.exe`) and switch `enabled` from `false` to `true` in it. \
 ![](https://cdn.discordapp.com/attachments/562954897163812865/817618088253849680/unknown.png)\
 Set `gameWidth` and `gameHeight` according to your in-game resolution. \
-![](https://cdn.discordapp.com/attachments/562954897163812865/817610780035907624/unknown.png)
+![](https://cdn.discordapp.com/attachments/562954897163812865/817610780035907624/unknown.png) \
 
-`overlayURL` could be any overlay that we have (look up http://localhost:24050) Get `overlayWidth` and `overlayHeight` from `Included Counters` spoiler on our [main page](https://github.com/l3lackShark/gosumemory)
+`overlayURL` could be any overlay that we have (look up http://localhost:24050) Get `overlayWidth` and `overlayHeight` from `Included Counters` spoiler on our [main page](https://github.com/l3lackShark/gosumemory) \
+
+**It is VERY important to set correct `overlayWidth` and `overlayHeight`**. 1920x1080 will work on almost everyting but you will sacrifice a lot of performance, because empty pixels are still pixels (1920x1080x4)=**8 MILLION bytes we have to push every 17ms**
 
 Once you load up your game you should be able to see your overlay at the bottom left corner.
 
