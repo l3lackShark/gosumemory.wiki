@@ -1,4 +1,4 @@
-To enable game overlays, go to your `config.ini` (should be right next to `gosumemory.exe`) and switch `enabled` from `false` to `true` in it.
+To enable game overlays, go to your `config.ini` (should be right next to `gosumemory.exe`) and switch `enabled` from `false` to `true` in it. \
 ![](https://cdn.discordapp.com/attachments/562954897163812865/817618088253849680/unknown.png)\
 Set `gameWidth` and `gameHeight` according to your in-game resolution. \
 ![](https://cdn.discordapp.com/attachments/562954897163812865/817610780035907624/unknown.png)
