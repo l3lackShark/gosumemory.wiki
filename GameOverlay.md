@@ -7,7 +7,7 @@ Set `gameWidth` and `gameHeight` according to your in-game resolution. \
 
 Once you load up your game you should be able to see your overlay at the bottom left corner.
 
-To move the position of the overlay Hold RIGHT SHIFT (**LEFT WON'T WORK**) and hit one of the following keys:
+To interact with the overlay hold RIGHT SHIFT (**LEFT WON'T WORK**) and hit one of the following keys:
 * Arrow keys to move the overlay UP/DOWN/LEFT/RIGHT
 * PgUP/PgDown to change the scale
 * Delete to reset the overlay into it's original position and scale
