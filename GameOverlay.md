@@ -1,4 +1,6 @@
 **WARNING: If you have NVIDIA FPS counter (Alt+Z), disable it or gameoverlay won't work!**
+**config.ini gets generated upon first launch and is not fetched at runtime. Restart your game/gosumemory to make changes**
+
 
 To enable in-game overlays, go to your `config.ini` (should be right next to `gosumemory.exe`) and switch `enabled` from `false` to `true` in it. \
 ![](https://cdn.discordapp.com/attachments/562954897163812865/817618088253849680/unknown.png)\
