@@ -1,4 +1,4 @@
-**WARNING: If you have NVIDIA FPS counter (Alt+Z), disable it or gameoverlay won't work!**
+**WARNING: If you have NVIDIA FPS counter (Alt+Z), disable it or gameoverlay won't work!**\
 **config.ini gets generated upon first launch and is not fetched at runtime. Restart your game/gosumemory to make changes**
 
 
