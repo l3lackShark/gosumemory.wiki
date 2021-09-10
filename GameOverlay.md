@@ -1,5 +1,5 @@
 **WARNING: If you have NVIDIA FPS counter (Alt+Z), disable it or gameoverlay won't work!**\
-**Turn off Compatibility Mode or the overlay will crash your game!**
+**Turn off Compatibility Mode or the overlay will crash your game!**\
 **config.ini gets generated upon first launch and is not fetched at runtime. Restart your game/gosumemory to make changes**
 
 
