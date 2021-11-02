@@ -18,6 +18,7 @@ To interact with the overlay hold RIGHT SHIFT (**LEFT WON'T WORK**) and hit one 
 * Arrow keys to move the overlay UP/DOWN/LEFT/RIGHT
 * PgUP/PgDown to change the scale
 * Delete to reset the overlay into it's original position and scale
+* End to refresh the page
 
 Or you could change the offsets manually in the `config.ini` (0,0 being the bottom left corner and scale is a float value multiplied by 10, represented as integer)
 * If you get white screen and a 404 error make sure that `overlayURL` is correct and you have the letest version of the static folder. You can obtain it at https://github.com/l3lackShark/static/archive/master.zip (unzip the contents of `static-master` to `static` in your gosumemory folder)
